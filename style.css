@@ -1,0 +1,131 @@
+/* Quantible-style theme: dark navy page, white card, green accent. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
+
+:root {
+    --ink: #16211d;
+    --muted: #6c7772;
+    --line: #dce2de;
+    --green: #30b982;
+    --green-dark: #087a52;
+    --red: #d94d5c;
+    --navy: #101a17;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Manrope', system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--navy);
+}
+
+.page {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    padding: 24px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(48, 185, 130, .12), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(48, 185, 130, .08), transparent 45%),
+        var(--navy);
+}
+
+.card {
+    width: min(420px, 100%);
+    padding: 36px;
+    background: #fff;
+    border: 1px solid #d9e0dc;
+    border-radius: 8px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, .35);
+}
+
+h1 {
+    margin: 0 0 6px;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: -.04em;
+}
+
+.subtitle {
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.welcome {
+    margin: 8px 0 6px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #57625d;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    height: 44px;
+    margin-bottom: 18px;
+    padding: 0 12px;
+    border: 1px solid #ccd5d0;
+    border-radius: 5px;
+    color: var(--ink);
+    font: 14px 'DM Mono', ui-monospace, monospace;
+}
+
+input:focus {
+    outline: 2px solid var(--green);
+    outline-offset: 1px;
+    border-color: var(--green);
+}
+
+.password-field { position: relative; }
+.password-field input { padding-right: 64px; }
+.password-field button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 44px;
+    padding: 0 14px;
+    border: 0;
+    background: transparent;
+    color: var(--green-dark);
+    font: 600 13px 'Manrope', sans-serif;
+    cursor: pointer;
+}
+
+.primary {
+    display: block;
+    width: 100%;
+    height: 46px;
+    margin-top: 4px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--green);
+    color: #fff;
+    font: 600 15px 'Manrope', sans-serif;
+    line-height: 46px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background .15s;
+}
+
+.primary:hover { background: var(--green-dark); }
+
+.error {
+    margin: 0 0 18px;
+    padding: 10px 12px;
+    border: 1px solid rgba(217, 77, 92, .35);
+    border-radius: 5px;
+    background: rgba(217, 77, 92, .08);
+    color: var(--red);
+    font-size: 14px;
+    font-weight: 600;
+}
